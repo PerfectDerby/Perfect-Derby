@@ -52,8 +52,8 @@
 
 
     <!-- Preload Font to prevent FOUC (Flash of Unstyled Content) -->
-  <script type="module" crossorigin src="./assets/index-Ck5-p6F-.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-EDhwzig4.css">
+  <script type="module" crossorigin src="./assets/index-Be6YvGY3.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D9bFEXB6.css">
 </head>
 
 <body>
@@ -552,9 +552,27 @@
             <div id="message-subtext">1 STRIKE = GAME OVER</div>
         </div>
 
-        <div id="pause-btn">
-            <svg viewBox="0 0 24 24" fill="currentColor" style="width: 100%; height: 100%;"><path d="M4 4h6v16H4zM14 4h6v16H14z"/></svg>
-        </div>
+        <button id="pause-btn" type="button" aria-label="Pause game" aria-keyshortcuts="P Escape">
+            <svg viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+                <path fill="var(--arc-ink)" d="M4 0h16v2h2v2h2v16h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+                <path fill="var(--arc-rail)" d="M4 3h16v2h2v13h-2v3H4v-3H2V5h2z"/>
+                <g class="key-face">
+                    <path fill="var(--arc-hi)" d="M4 2h16v2h2v13h-2v2H4v-2H2V4h2z"/>
+                    <path fill="var(--arc-edge)" d="M2 11h20v6h-2v2H4v-2H2z"/>
+                    <path fill="var(--arc-field)" d="M5 4h14v1h1v11h-1v1H5v-1H4V5h1z"/>
+                    <path fill="var(--arc-tile)" d="M5 5h14v5H5z"/>
+                    <path fill="#e5f6ff" d="M5 2h7v1H5zM2 5h1v4H2z"/>
+                    <g class="key-pause">
+                        <path fill="var(--arc-gold)" d="M7 6h4v10H7zm6 0h4v10h-4z"/>
+                        <path fill="var(--arc-type)" d="M7 6h4v8H7zm6 0h4v8h-4z"/>
+                    </g>
+                    <g class="key-resume">
+                        <path fill="var(--arc-green)" d="M8 5h2v1h2v1h2v1h2v2h2v2h-2v1h-2v1h-2v1h-2v1H8z"/>
+                        <path fill="#eaffda" d="M8 5h2v1h2v1h2v1h2v1h-3V8h-2V7H9v6H8z"/>
+                    </g>
+                </g>
+            </svg>
+        </button>
         <div id="pause-overlay">PAUSED</div>
 
         <!-- Daily Retry Modal -->
